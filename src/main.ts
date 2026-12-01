@@ -3,7 +3,6 @@ import { createNavbar } from './components/navbar'
 import { createHero } from './components/hero'
 import { createAbout } from './components/about'
 import { createTechnologies } from './components/technologies'
-import { createProjects } from './components/projects'
 import { createExperience } from './components/experience'
 import { createContact } from './components/contact'
 import { createFooter } from './components/footer'
@@ -14,7 +13,6 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
   ${createHero()}
   ${createAbout()}
   ${createTechnologies()}
-  ${createProjects()}
   ${createExperience()}
   ${createContact()}
   ${createFooter()}

@@ -103,7 +103,7 @@ const competencias: Competencia[] = [
 
 export function createTechnologies(): string {
   return `
-    <section id="tecnologias" class="py-16 md:py-24 bg-white">
+    <section id="tecnologias" class="py-16 md:py-24 bg-gray-50">
 
       <div class="max-w-6xl mx-auto px-6">
 

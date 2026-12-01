@@ -1,6 +1,6 @@
 export function createHero(): string {
   return `
-    <section id="inicio" class="relative min-h-[80vh] flex items-center overflow-hidden bg-white">
+    <section id="inicio" class="relative min-h-[90vh] flex items-center overflow-hidden bg-white">
 
       <!-- Grade sutil no fundo -->
       <div

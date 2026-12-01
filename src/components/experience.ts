@@ -32,7 +32,7 @@ const experiencias: Experiencia[] = [
 
 export function createExperience(): string {
   return `
-    <section id="experiencia" class="py-16 md:py-24 bg-gray-50">
+    <section id="experiencia" class="py-16 md:py-24 bg-white">
       <div class="max-w-6xl mx-auto px-6">
 
         <!-- Cabeçalho -->
